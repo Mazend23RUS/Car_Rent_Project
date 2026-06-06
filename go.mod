@@ -1,0 +1,3 @@
+module car-rent-project
+
+go 1.26.0
